@@ -30,7 +30,7 @@ That should be enough, for more info you can read here: [Crendentials](https://m
 
 In frontend we have the token hardcoded in a class, I know that is not pretty but I didn't have time to stored in a different way.
 
-You have to send the **app_token** always with each request you do to the server.
+You have to send a header like **`X-Api-Key: SMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c`** always with each request you do to the server.
 
 Find more about how to use the endpoints here
 
