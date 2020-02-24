@@ -34,10 +34,6 @@ You have to send a header like **`X-Api-Key: SMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c
 
 Find more about how to use the endpoints here
 
-## App diagram ##
-
-One of the most cool features this API has is that we connect to [TheMovieDB](https://www.themoviedb.org/)
-
 ## Testing ##
 
 This project uses **Rspec** for testing, we have models, controllers, and services tests, don't forget to check them out!.
